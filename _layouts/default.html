@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: "en-US" }}">
   <head>
+    {%- case page.url -%}
+      {%- when "/articles/" or "/es/articles/" -%}{%- assign en_url = "/articles/" -%}{%- assign es_url = "/es/articles/" -%}
+      {%- else -%}{%- assign en_url = "/" -%}{%- assign es_url = "/es/" -%}
+    {%- endcase %}
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
 {% seo title=false %}
     {% if page.lang == "es" %}<title>{{ page.title | escape }}</title>{% else %}<title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>{% endif %}
-    {% if page.url == "/" or page.url == "/es/" %}<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
-    <link rel="alternate" hreflang="es" href="{{ '/es/' | absolute_url }}">
-    <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">{% endif %}
+    <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+    <link rel="alternate" hreflang="es" href="{{ es_url | absolute_url }}">
+    <link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
     <style>
@@ -17,25 +21,35 @@
       .site-header { padding-bottom: 0.75rem; margin-bottom: 2rem; border-bottom: 1px solid #d0d7de; }
       .site-header .site-name { font-weight: 600; margin-right: auto; }
       .site-header a[aria-current="page"] { font-weight: 600; color: inherit; }
+      .site-nav .lang-switch { display: inline-flex; gap: 0.5rem; padding-left: 1rem; border-left: 1px solid #d0d7de; }
+      .site-nav .lang-switch a[aria-current="true"] { font-weight: 600; color: inherit; text-decoration: none; }
       .site-footer { padding-top: 0.75rem; margin-top: 3rem; border-top: 1px solid #d0d7de; }
     </style>
   </head>
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
       <header class="site-header">
-        <nav class="site-nav" aria-label="This site">
-          {% if page.lang == "es" %}
+        {% if page.lang == "es" %}
+        <nav class="site-nav" aria-label="Este sitio">
           <span class="site-name">Historial de publicaciones</span>
           <a href="{{ '/es/' | relative_url }}"{% if page.url == '/es/' %} aria-current="page"{% endif %}>Artículos académicos</a>
-          <a href="{{ '/articles/' | relative_url }}">Artículos y publicaciones breves (en inglés)</a>
-          <a href="{{ '/' | relative_url }}" lang="en" hreflang="en">English</a>
-          {% else %}
+          <a href="{{ '/es/articles/' | relative_url }}"{% if page.url == '/es/articles/' %} aria-current="page"{% endif %}>Artículos y publicaciones</a>
+          <span class="lang-switch" role="group" aria-label="Idioma">
+            <a href="{{ en_url | relative_url }}" lang="en" hreflang="en" title="English version of this page">EN</a>
+            <a href="{{ es_url | relative_url }}" lang="es" hreflang="es" aria-current="true" title="Versión en español de esta página">ES</a>
+          </span>
+        </nav>
+        {% else %}
+        <nav class="site-nav" aria-label="This site">
           <span class="site-name">{{ site.title | escape }}</span>
           <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Papers</a>
           <a href="{{ '/articles/' | relative_url }}"{% if page.url == '/articles/' %} aria-current="page"{% endif %}>Articles and posts</a>
-          <a href="{{ '/es/' | relative_url }}" lang="es" hreflang="es">Español</a>
-          {% endif %}
+          <span class="lang-switch" role="group" aria-label="Language">
+            <a href="{{ en_url | relative_url }}" lang="en" hreflang="en" aria-current="true" title="English version of this page">EN</a>
+            <a href="{{ es_url | relative_url }}" lang="es" hreflang="es" title="Versión en español de esta página">ES</a>
+          </span>
         </nav>
+        {% endif %}
       </header>
 
       {{ content }}

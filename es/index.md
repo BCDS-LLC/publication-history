@@ -14,7 +14,7 @@ Business Consultants for Digital Solutions, LLC ([BC-DS](https://bc-ds.com/)) es
 
 Esta página es la versión en español de la [página en inglés](https://bcds-llc.github.io/publication-history/). Si alguna vez difieren, rige la versión en inglés. Los títulos de los artículos se dan en el idioma en que se publicaron, y las citas de la sección «Los términos en estos documentos» se dejan en inglés, tal como se publicaron, con su traducción al lado.
 
-Esta página registra cómo BC-DS ha publicado su trabajo sobre la disciplina de arquitectura de decisiones. Abarca los artículos del marco de Monica M. Hernandez y Daniel A. Montero. Sus artículos y publicaciones breves, en inglés y en español, en LinkedIn, en PM World Journal, en Influential Women, en bc-ds.com y, antes de los modelos, en convoking4.com, están en una segunda página, en inglés: [Articles and posts by Monica M. Hernandez and Daniel A. Montero](https://bcds-llc.github.io/publication-history/articles/). Para cada pieza da la fecha y lo que la prueba, y dónde puede comprobarlo cualquiera cuando la prueba es pública. Registra solo las publicaciones de BC-DS y de sus dos autores. No afirma nada sobre quién usó primero las palabras «decision architecture» o «arquitectura de decisiones», ni sobre el uso que otros hayan hecho de ellas.
+Esta página registra cómo BC-DS ha publicado su trabajo sobre la disciplina de arquitectura de decisiones. Abarca los artículos del marco de Monica M. Hernandez y Daniel A. Montero. Sus artículos y publicaciones, en inglés y en español, en LinkedIn, en PM World Journal, en Influential Women, en bc-ds.com y, antes de los modelos, en convoking4.com, están en una segunda página: [Artículos y publicaciones de Monica M. Hernandez y Daniel A. Montero](https://bcds-llc.github.io/publication-history/es/articles/). Para cada pieza da la fecha y lo que la prueba, y dónde puede comprobarlo cualquiera cuando la prueba es pública. Registra solo las publicaciones de BC-DS y de sus dos autores. No afirma nada sobre quién usó primero las palabras «decision architecture» o «arquitectura de decisiones», ni sobre el uso que otros hayan hecho de ellas.
 
 Todas las horas se dan en UTC, con la hora de Rockville al lado. Cada tabla muestra primero lo más reciente, y la sección más reciente va primero.
 
@@ -115,9 +115,9 @@ Los términos que enumera incluyen Business Decision Architecture (BDA), como "O
 
 Estas citas registran el uso público que BC-DS hizo de los términos. No afirman que BC-DS fuera el primero en usarlos.
 
-## Artículos y publicaciones breves
+## Artículos y publicaciones
 
-Los artículos y publicaciones breves de Monica M. Hernandez y Daniel A. Montero que usan estos términos, y sus piezas anteriores sobre la toma de decisiones, están en su propia página, en inglés: [Articles and posts by Monica M. Hernandez and Daniel A. Montero](https://bcds-llc.github.io/publication-history/articles/), con la fecha de cada uno y lo que la prueba.
+Los artículos y publicaciones de Monica M. Hernandez y Daniel A. Montero que usan estos términos, y sus piezas anteriores sobre la toma de decisiones, están en su propia página, [Artículos y publicaciones de Monica M. Hernandez y Daniel A. Montero](https://bcds-llc.github.io/publication-history/es/articles/), con la fecha de cada uno y lo que la prueba.
 
 ## Cómo comprobarlo
 
@@ -125,7 +125,7 @@ Los artículos y publicaciones breves de Monica M. Hernandez y Daniel A. Montero
 2. **Los commits.** Cada enlace a un commit abre el registro de GitHub, con su fecha y la marca Verified de GitHub.
 3. **Zenodo.** Cada DOI abre la ficha de Zenodo, que muestra la fecha del artículo, su versión y sus archivos con sus sumas de verificación.
 4. **SSRN.** Cada enlace a SSRN abre la página del resumen, que muestra la fecha en que SSRN lo publicó y el DOI de Zenodo.
-5. **Los artículos y publicaciones breves.** La [página de artículos y publicaciones breves](https://bcds-llc.github.io/publication-history/articles/) explica cómo comprobar cada uno.
+5. **Los artículos y publicaciones.** La [página de artículos y publicaciones](https://bcds-llc.github.io/publication-history/es/articles/) explica cómo comprobar cada uno.
 
 ## Cómo se mantiene esta página
 

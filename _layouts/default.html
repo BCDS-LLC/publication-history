@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ page.lang | default: site.lang | default: "en-US" }}">
   <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
 {% seo title=false %}
-    <title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+    {% if page.lang == "es" %}<title>{{ page.title | escape }}</title>{% else %}<title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>{% endif %}
+    {% if page.url == "/" or page.url == "/es/" %}<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+    <link rel="alternate" hreflang="es" href="{{ '/es/' | absolute_url }}">
+    <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">{% endif %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
     <style>
@@ -21,9 +24,17 @@
     <div class="container-lg px-3 my-5 markdown-body">
       <header class="site-header">
         <nav class="site-nav" aria-label="This site">
+          {% if page.lang == "es" %}
+          <span class="site-name">Historial de publicaciones</span>
+          <a href="{{ '/es/' | relative_url }}"{% if page.url == '/es/' %} aria-current="page"{% endif %}>Artículos académicos</a>
+          <a href="{{ '/articles/' | relative_url }}">Artículos y publicaciones breves (en inglés)</a>
+          <a href="{{ '/' | relative_url }}" lang="en" hreflang="en">English</a>
+          {% else %}
           <span class="site-name">{{ site.title | escape }}</span>
           <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Papers</a>
           <a href="{{ '/articles/' | relative_url }}"{% if page.url == '/articles/' %} aria-current="page"{% endif %}>Articles and posts</a>
+          <a href="{{ '/es/' | relative_url }}" lang="es" hreflang="es">Español</a>
+          {% endif %}
         </nav>
       </header>
 
@@ -33,13 +44,13 @@
         <nav class="site-nav" aria-label="BC-DS">
           <a href="https://bc-ds.com/">BC-DS</a>
           <a href="https://decisiontect.com/">Decisiontect™</a>
-          <a href="https://github.com/BCDS-LLC/publication-history">This record on GitHub</a>
+          <a href="https://github.com/BCDS-LLC/publication-history">{% if page.lang == "es" %}Este registro en GitHub{% else %}This record on GitHub{% endif %}</a>
         </nav>
       </footer>
 
       {% if site.github.private != true and site.github.license %}
       <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
-        This site is open source. {% github_edit_link "Improve this page" %}.
+        {% if page.lang == "es" %}Este sitio es de código abierto. {% github_edit_link "Mejorar esta página" %}.{% else %}This site is open source. {% github_edit_link "Improve this page" %}.{% endif %}
       </div>
       {% endif %}
     </div>

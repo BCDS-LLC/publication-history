@@ -41,6 +41,8 @@ Each paper of April 2026 was published first on Zenodo, with a DOI, and then lis
 
 On 9 December 2026 the six papers of the series were published again on Zenodo: a new version of each English paper, under the same DOI for all its versions as given below, and, for the first time, a Spanish edition of each. The Spanish editions are translations of the English versions of the same day. Each Spanish edition has its own DOI for all its versions: [10.5281/zenodo.24482281](https://doi.org/10.5281/zenodo.24482281) for *Arquitectura de decisiones*, [10.5281/zenodo.24482479](https://doi.org/10.5281/zenodo.24482479) for *La Disciplina de Arquitectura de Decisiones*, [10.5281/zenodo.24482541](https://doi.org/10.5281/zenodo.24482541) for *Distorsión de decisiones en la era de la IA*, [10.5281/zenodo.24482654](https://doi.org/10.5281/zenodo.24482654) for *El Principio del Doble Lente*, [10.5281/zenodo.24482720](https://doi.org/10.5281/zenodo.24482720) for ADI and [10.5281/zenodo.24482800](https://doi.org/10.5281/zenodo.24482800) for ADO. ADI is the Spanish edition of SDA, and ADO of BDA. For these twelve, the time given beside the date is when Zenodo published the record, as the record states it.
 
+The discipline's site, with the papers' definition, the reference model and the knowledge base: [decisionarchitecturediscipline.org](https://decisionarchitecturediscipline.org/en/).
+
 ### SSRN, from November 2026
 
 | SSRN | Paper | Posted on SSRN | Since then |
